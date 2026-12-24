@@ -1,7 +1,7 @@
-# NCRB 2015: District/Area-wise Crimes Against Women — SQL Level 2
+# NCRB 2015: District/Area-wise Crimes Against Women — SQL Analysis
 
 **Prepared by:** Vikash Kumar  
-**Project type:** India Social Issue Analysis | SQL Level 2  
+**Project type:** India Social Issue Analysis  
 **Tools:** Microsoft SQL Server / SQL Server Management Studio (SSMS)
 
 ## 1. Project overview
@@ -33,7 +33,7 @@ This project analyzes reported crimes against women across Indian states, Union 
 
 The two images pair SQL excerpts with figures from the project report. They are report summaries, not live SSMS captures.
 
-![Four queries covering total reported crimes and three selected categories](images/national-totals.jpg)
+![Four queries covering total reported crimes and three selected categories](./national-totals.jpg)
 
 
 | Metric | Value |
@@ -57,7 +57,7 @@ These values are from the 816-row analysis dataset and associated SSMS results, 
 
 Uttar Pradesh recorded 2,309 more cases than West Bengal. The share column divides each state total by 327,394 and rounds to two decimal places.
 
-![Top five states by reported cases, with the SQL ranking query](images/state-ranking.jpg)
+![Top five states by reported cases, with the SQL ranking query](./state-ranking.jpg)
 
 
 - **Total reported crimes:** Uttar Pradesh (35,527), West Bengal (33,218), Maharashtra (31,126), Rajasthan (28,165), Madhya Pradesh (24,135).
@@ -68,7 +68,7 @@ Uttar Pradesh recorded 2,309 more cases than West Bengal. The share column divid
 
 **Interpretation caution:** These are *absolute reported case counts*, not population-adjusted crime rates or direct measures of personal safety. Reporting practices, population size, classification and administrative coverage can influence comparisons. The dataset covers one year, so it does not support claims about multi-year trends or causation.
 
-## 5. SQL methods and exam coverage
+## 5. SQL methods and analytical coverage
 
 The SQL script contains **Q1–Q60**, covering dataset exploration, auditing and cleaning, KPIs, univariate analysis, bivariate analysis, multivariate analysis, `GROUP BY`, `HAVING`, subqueries, CTEs, views, and window functions. It includes a corrected numeric validation query and a separate batch (`GO`) for `CREATE VIEW`.
 
@@ -78,7 +78,7 @@ The project report is organized into 12 sections: Executive Summary; Social Issu
 
 - [SQL script](VikashKumar_SQLL2_India.sql)
 - [Analysis report](VikashKumar_SQLL2_India_Report.docx)
-- The images folder contains both illustrated query summaries.
+- [National totals illustration](./national-totals.jpg) and [state ranking illustration](./state-ranking.jpg).
 
 ## 7. Running the SQL project in SSMS
 
